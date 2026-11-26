@@ -1,0 +1,32 @@
+thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
+print(thislist.sort(key=str.lower))
+print(thislist.sort(reverse=True))
+print(thislist.reverse)
+numbers = [8, 3, 6, 1, 9]
+newlist=numbers.sort()
+print(numbers)
+words = ["apple", "cat", "banana", "dog", "elephant"]
+words.sort(key=len)
+print(words)
+def kei(n):
+    return n%10
+numbers1= [23, 11, 45, 32, 19, 28]
+numbers1.sort(key=kei)
+print(numbers1)
+words = ["python", "java", "html", "css"]
+words.sort(reverse=True)
+print(words)
+
+students = [("Ram", 85), ("Hari", 70), ("Sita", 95)]
+students.sort(key=lambda x: x[1])
+print(students)
+students1 = [
+    {"name": "Ram", "marks": 80},
+    {"name": "Hari", "marks": 95},
+    {"name": "Sita", "marks": 75}
+]
+students1.sort(key=lambda x: x["marks"])
+print(students1)
+numbe = [5, 2, 8, 1, 9, 4, 6, 3]
+numbe.sort(key=lambda x:x%2==0)
+print(numbe)
