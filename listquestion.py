@@ -49,3 +49,9 @@ print(table)
 num3=[1,2,3,5,3,2,5,5]
 rmo=[x for x,i in enumerate(num3) if x not in num3[:i]]
 print(rmo)
+numbers = (10, 20, 30, 10, 40, 10, 20, 30, 10)
+
+most_frequent = max(numbers, key=numbers.count)
+
+print("Most frequent number:", most_frequent)
+print("Frequency:", numbers.count(most_frequent))
