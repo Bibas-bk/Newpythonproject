@@ -30,3 +30,13 @@ if amount>0 and amount%500==0 and remain>=1000:
     print(f"withdraw sucessfully /n Your remaining balance is Rs {your_balance-amount}")
 else:
     print("insufficient balance.thank you!")
+#ultimate logic challenge
+a=int(input("enter a value of a"))
+b=int(input("enter a value of b"))
+c=int(input("enter a value of c"))
+d=int(input("enter a value of d"))
+total=a+b+c+d
+if (a%2==0+b%2==0+c%2==0+d%2==0)==2 and total>100 and (a%7==0 or b%7==0 or c%7==0 or d%7==0) and (a!=b and a!=c and a!=d and b!=c and b!=d and c!=d) and a!=(min(a,b,c,d)):
+    print("it is super number")
+else:
+    print("normal number")
