@@ -14,3 +14,11 @@ if total==180:
         pass
 else:
     print("Impossible triangle")
+
+#the password detective
+password=input("enter a password")
+if len(password)>=8 and  any(char.isdigit() for char in password) and password=="password123":
+    print("login sucessfully")
+else:
+    print("invalid password")
+
