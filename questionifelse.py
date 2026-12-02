@@ -22,3 +22,11 @@ if len(password)>=8 and  any(char.isdigit() for char in password) and password==
 else:
     print("invalid password")
 
+#the atm mystery
+your_balance=10000
+amount=int(input("enter amount for withdraw:"))
+remain=your_balance-amount
+if amount>0 and amount%500==0 and remain>=1000:
+    print(f"withdraw sucessfully /n Your remaining balance is Rs {your_balance-amount}")
+else:
+    print("insufficient balance.thank you!")
