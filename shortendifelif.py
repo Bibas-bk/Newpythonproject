@@ -11,3 +11,28 @@ print("bigger",bigger)
 username=input("enter a username")
 displayname=username if username else "Guest"
 print("welcome",displayname)
+#python logic operators
+print("use of and operator")
+a=100
+b=200
+c=300
+if a>b and a>c:
+    print(f"{a}  is greatest num ")
+elif b>c:
+    print(f"{b} is greatest num")
+else:
+    print(f"{c} is greatest num")
+
+print("use of or operator")
+a=int(input("enter a value of a"))
+b=int(input("enter a value of b"))
+if a>b or a==b:
+    print(f"{a} is a greater or equal to num ")
+
+print("use of not operator")
+
+x=input("enter a value of x")
+y=input("enter a value of y")
+if  not len(x)>len(y):
+    print("hello")
+
