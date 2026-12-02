@@ -55,3 +55,11 @@ if temp>20:
 
 if temp>20 and is_sunny:
     print("perfect weather to swim")
+#pass operator is used to empty place where there in no condition in ifelse condition
+num=int(input("enter a random num (1-100)"))
+if num>100:
+    print("invalid num selection")
+elif num<0:
+    pass
+else:
+    print("HELLO")
