@@ -36,3 +36,22 @@ y=input("enter a value of y")
 if  not len(x)>len(y):
     print("hello")
 
+#nested if statements
+age=int(input("enter your age"))
+has_license=True
+if age>=18:
+    if has_license:
+        print("you can drive")
+    else:
+        print("you cannot drive")
+else:
+    print("you are nabalik")
+#important concept nested if vs logical operator
+temp=float(input("enter a temperature of surrounding"))
+is_sunny=True
+if temp>20:
+    if is_sunny:
+        print("perfect wether to bath")
+
+if temp>20 and is_sunny:
+    print("perfect weather to swim")
