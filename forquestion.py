@@ -18,3 +18,28 @@ if num1==reversed:
     print("number is palindrome")
 else:
     print("number is not palindrome")
+
+print("check the num is prime or not")
+number=int(input("enter a number to check"))
+if number<=1:
+    print("number is not prime")
+else:
+    for x in range(2,number):
+        if number%x==0:
+            print("number is not prime")
+            break
+    else:
+        print("number is prime")
+
+#finding second largest number
+number=[]
+for i in range(10):
+    i=int(input("enter a value"))
+    number.append(i)
+largest=number[0]
+second_largest=0
+for x in number:
+    if x>largest:
+        second_largest=largest
+        largest=x
+print("secondlargest=",second_largest)
