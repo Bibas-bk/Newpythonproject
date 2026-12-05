@@ -17,3 +17,26 @@ def my_name(animal,name1):#it is shortend as kwargs
     print(name1)
 
 my_name(animal="cow",name1="hari")#it use a key value arguments
+#different types of data
+def demo2(fruits):
+    for fruit in fruits:
+        print(fruit)
+
+my_fruits=["apple","ball","cat","dog"]
+print(demo2(my_fruits))
+#passing a dictionary
+def ram(details):
+    print("name:",details["name"])
+    print("age:",details["age"])
+dict1={"name":"ram","age":23}
+ram(dict1)
+#function returning a tuple
+def shyam():
+    return (10,30)
+x,y=shyam()
+print(x)
+print(y)
+#* this can be added before the arguments to specify there is only one arguments
+def ranom1(*,name):
+    print(name)
+ranom1(name="bibas")
