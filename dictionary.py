@@ -37,3 +37,9 @@ print(m)
 #checking a condition
 if "name" in details:
     print("yes it is present")
+
+#update() is used to change and replace to new value in dictionary
+details.update({"gender":"female"})
+#it is also used to add new key value in dictionary
+details.update({"Dob":"2064/10/17"})
+print(details)
