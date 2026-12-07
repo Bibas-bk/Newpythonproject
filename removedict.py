@@ -25,3 +25,10 @@ for x in bookdata.values():
     print(x)
 for x,y in bookdata.items():
     print(x,":",y)
+#copy a dictionary
+animal={"name":"dog","color":"white","type":"German shepherd"}
+demo=animal.copy()
+print("demo")#i make a copy of dictionary using dict
+#we can use dict()constructor also
+demo1=dict(animal)
+print(demo1)
