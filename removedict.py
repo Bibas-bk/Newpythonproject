@@ -7,6 +7,7 @@ car.pop("brand")
 print(car)
 car.update({'engine':"4cylinder"})
 print(car)
+print(car.get("brand"))
 car.popitem()
 print(car)
 del car["year"]
@@ -32,3 +33,28 @@ print("demo")#i make a copy of dictionary using dict
 #we can use dict()constructor also
 demo1=dict(animal)
 print(demo1)
+#nested dictionary in python
+students={
+    "students1":{
+        "name":"ram","roll":1
+    },
+    "students2":{
+            "name":"seema","roll":2
+        },
+        "students3":{
+                "name":"safal","roll":3
+            },
+        "students1":{
+                "name":"shiva","roll":4
+            }
+        
+    
+
+}
+print(students["students1"]["roll"])
+print(students["students3"]["name"])
+#loop in nested dictionary
+for x ,obj in students.items():
+    print(x)
+    for j in obj:
+        print(j+":",obj[j])
