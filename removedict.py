@@ -12,3 +12,16 @@ print(car)
 del car["year"]
 print(car)
 car.clear()
+#loop through dictionary
+bookdata={"name":"gitanjali","author":"ram babu paneru","published":2007,"price":250}
+for x in bookdata:
+    print(x)
+for x in bookdata:
+    print(bookdata[x])
+#we can also use keys() and values()method to print keys and values
+for x in bookdata.keys():
+    print(x)
+for x in bookdata.values():
+    print(x)
+for x,y in bookdata.items():
+    print(x,":",y)
