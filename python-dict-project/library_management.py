@@ -19,12 +19,25 @@ bookdetails={"munamadan":"Laxmi parsad devkota","Harry Potter": "J.K. Rowling",
     "Think and Grow Rich": "Napoleon Hill",
     "Rich Dad Poor Dad": "Robert Kiyosaki"
              }
-available=[]
+available=list(bookdetails.keys())
 booked=[]
+
+print("Search for a book")
 search=input("enter a name of book to search")
 if search in bookdetails.keys():
     print("book is available ")
-    
 else:
     print("book is not available now")
-    
+
+print("Printing all book details")
+print(bookdetails)
+
+print("Adding new book to library store")
+bookname=input("enter a name of book")
+author=input("enter a name of author")
+if bookname not in bookdetails.keys():
+    bookdetails.upadate({bookname:author})
+    print("book added sucessfully")
+else:
+    print("book already exists");
+
