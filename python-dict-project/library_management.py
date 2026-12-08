@@ -36,8 +36,30 @@ print("Adding new book to library store")
 bookname=input("enter a name of book")
 author=input("enter a name of author")
 if bookname not in bookdetails.keys():
-    bookdetails.upadate({bookname:author})
+    bookdetails.update({bookname:author})
+    available.append(bookname)
     print("book added sucessfully")
 else:
     print("book already exists");
 
+print("issues a book")
+name1=input("enter name of book to issue")
+if name1 in available:
+    available.remove(name1)
+    booked.append(name1)
+    print("book issued succesfully")
+else:
+    print("book is unavailable")
+
+print("return a book")
+name2=input("enter name of book to return")
+if name2 in booked:
+    booked.remove(name2)
+    available.append(name2)
+    print("Book returned successfully")
+else:
+    print("book lost")
+
+# Display available and issued books
+print("\nAvailable Books:", available)
+print("Issued Books:", booked)
