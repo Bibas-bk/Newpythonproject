@@ -17,3 +17,8 @@ if search in students.keys():
     print(f"{search} is in dictionary")
 else:
     print(f"{search}doesnot exist in dictionary")
+highest=0
+for x in students.values():
+    if x>highest:
+        highest=x
+print("highest marks of student is :",highest)
