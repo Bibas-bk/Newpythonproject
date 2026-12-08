@@ -22,3 +22,6 @@ for x in students.values():
     if x>highest:
         highest=x
 print("highest marks of student is :",highest)
+rname=input("enter a name of student to remove from student")
+students.pop(rname)
+print(students)
