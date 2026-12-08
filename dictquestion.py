@@ -25,3 +25,12 @@ print("highest marks of student is :",highest)
 rname=input("enter a name of student to remove from student")
 students.pop(rname)
 print(students)
+
+#find duplicate in dictionary
+data={"a":10,"b":20,"c":30,"d":10}
+unique=[]
+for x,y in data.items():
+    if y  in unique:
+        print(f"{y }is duplicate num")
+    else:
+        unique.append(y)
