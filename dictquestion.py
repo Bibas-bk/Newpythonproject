@@ -34,3 +34,10 @@ for x,y in data.items():
         print(f"{y }is duplicate num")
     else:
         unique.append(y)
+
+#converting two list in dictionary
+list1=["ram","shyam","hari"]
+list2=[1,2,3]
+ram=dict(zip(list1,list2))#zip() is used to combine correspondig elements from two lists
+
+print(ram)
