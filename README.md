@@ -1,2 +1,1 @@
-# Newpythonproject
-Some my practice python code
+#python basics {function,example,small conceptual project}
