@@ -47,3 +47,5 @@ print("Checking balance of account")
 c_no=int(input("enter a account no:"))
 if c_no in accounts.keys():
     print("Your current balance is:",accounts[c_no]["balance"])
+
+print(accounts)
