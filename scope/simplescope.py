@@ -26,3 +26,13 @@ def change():
     print(x+5)
 change()
 print(x)
+#nonlocal keyword
+def myfunc():
+    x=23
+    def ram():
+        nonlocal x
+        x=24
+    ram()
+    return x
+
+print(myfunc())
