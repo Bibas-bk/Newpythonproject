@@ -34,3 +34,14 @@ def changecase(n):
 def demmo():
     return "eHllo"
 print(demmo())
+#preserving function meta data
+import functools
+def changecase(func):
+    @functools.wraps(func)
+    def inner():
+        return func().upper()
+    return inner
+@changecase
+def details():
+    print("name:ram,age:18")
+print(details.__name__)
