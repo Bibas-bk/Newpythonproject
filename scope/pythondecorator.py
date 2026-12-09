@@ -16,3 +16,21 @@ def demo(nam):
     return("Namaste"+nam)
 
 print(demo("bibas"))
+
+#decorators with arguments
+def changecase(n):
+    def changecase(func):
+        def inner():
+            if n==1:
+                a=func().upper()
+            else:
+                a=func().lower()
+            return a
+        return inner
+    return changecase
+
+
+@changecase(0)
+def demmo():
+    return "eHllo"
+print(demmo())
