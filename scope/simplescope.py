@@ -36,3 +36,15 @@ def myfunc():
     return x
 
 print(myfunc())
+
+#tHE legb rule
+x="ram"
+def outer():
+    x="bk"
+    def inner():
+        x="inner"
+        print(x)
+    inner()
+    print(x)
+outer()
+print(x)
