@@ -11,3 +11,18 @@ def demo():
     print(x)
 demo()
 print(x)
+#same name variables inside and outside function
+name=input("enter your name")
+def demo1():
+    name=input("enter your local name")#this name has a local scope
+    print(name)
+demo1()
+print(name)#it has local scope
+
+#changing variable into a global scope
+def change():
+    global x
+    x=3000
+    print(x+5)
+change()
+print(x)
