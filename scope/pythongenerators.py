@@ -14,3 +14,11 @@ def count_up_to(n):
         count+=1
 for x in count_up_to(3):
     print(x)
+
+def gen():
+    yield "ram"
+    yield "binas"
+
+gen1=gen()
+print(next(gen1))
+print(next(gen1))
