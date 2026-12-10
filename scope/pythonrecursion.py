@@ -46,3 +46,6 @@ def max(numbers):
 
 numbers1=[1,2,3,5,6,34,45,12]
 print(max(numbers1))
+#checking a recursion limit
+import sys
+print(sys.getrecursionlimit())
