@@ -9,3 +9,17 @@ print(a)
 print(b)
 print(c)
 
+#different built in modules in python
+import platform
+a=platform.system()
+print(a)
+x=dir(platform)
+print(x)
+b=platform.python_branch()
+print(b)
+print(platform.python_version())
+
+#importing from module
+from module import persondetails as person1
+x=person1["name"]
+print(x)
