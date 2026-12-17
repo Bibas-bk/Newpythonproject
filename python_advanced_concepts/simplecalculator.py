@@ -32,6 +32,21 @@ match choice:
                 print(math.log2(num1))
             case __:
                 print("invalid log function")
+    case "trignometric":
+        choice=input("enter a choice(sin,cos ,tan)")
+        match choice:
+            case "sin":
+                num1=float(input("enter a value "))
+                print(math.sin(num1))
+            case "cos":
+                num1=float(input("enter a value "))
+                print(math.cos(num1))
+            case "tan":
+                num1=float(input("enter a value "))
+                print(math.sin(num1))
+    case _:
+        print("Invalid choice ")
+        raise SyntaxError
 
 
 
