@@ -8,9 +8,6 @@ match choice:
             case "area":
                 r=float(input("enter a value of radius"))
                 print(math.pi*pow(r,2))
-            case "volume":
-                r=float(input("enter a value of radius"))
-                print(4/3*math.pi*pow(r,3))
             case "circumference":
                 r=float(input("enter a value of radius"))
                 print(2*math.pi*r)
@@ -19,6 +16,23 @@ match choice:
     case "triangle":
         x=float(input("enter a value of b"))
         y=float(input("enter a value of h"))
-        print(1/2*x*y)
+        print("area:",1/2*x*y)
+    case "sphere":
+        r=float(input("enter a value of radius"))
+        print("volume:",4/3*math.pi*pow(r,3))
+    case "cylinder":
+        r=float(input("enter a value of radius"))
+        h=float(input("enter a value of h"))
+        print("volume:",math.pi*pow(r,2)*h)
+    case "dcal":
+        x1=float(input("enter a value of x1"))
+        x2=float(input("enter a value of x2"))
+        y1=float(input("enter a value of y1"))
+        y2=float(input("enter a value of y2"))
+        print("distance:",math.sqrt(pow((x2-x1),2)+pow((y2-y1),2)))
+    case _:
+        raise SyntaxError
+
+
     
         
