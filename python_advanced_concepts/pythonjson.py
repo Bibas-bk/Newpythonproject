@@ -7,3 +7,9 @@ print(y["name"])
 bookdetails={"name":"munamadan","author":"laxmi parsad devkota","price":350}
 y=json.dumps(bookdetails)
 print(y)
+
+print(json.dumps(["apple","ball","cat"]))
+print(json.dumps((1,2,3,4)))
+print(json.dumps("hello"))
+print(json.dumps(True))
+print(json.dumps(None))
