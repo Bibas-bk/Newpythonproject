@@ -30,6 +30,10 @@ match choice:
         y1=float(input("enter a value of y1"))
         y2=float(input("enter a value of y2"))
         print("distance:",math.sqrt(pow((x2-x1),2)+pow((y2-y1),2)))
+    case "hcal":
+        x=float(input("enter value"))
+        y=float(input("enter value"))
+        print("hcal",math.sqrt(pow(x,2)+pow(y,2)))
     case _:
         raise SyntaxError
 
