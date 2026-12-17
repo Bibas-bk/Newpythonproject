@@ -16,3 +16,9 @@ match choice:
                 print(2*math.pi*r)
             case _:
                 raise SyntaxError
+    case "triangle":
+        x=float(input("enter a value of b"))
+        y=float(input("enter a value of h"))
+        print(1/2*x*y)
+    
+        
