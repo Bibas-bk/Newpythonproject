@@ -1,7 +1,8 @@
 import json
+from pathlib import Path
 
 def load_users():
-    with open("login.json","r") as file:
+    with open(Path(__file__).with_name("login.json"),"r") as file:
       users=json.load(file)
     return users
 
@@ -15,7 +16,7 @@ def registration():
       print("username already exists")
    else:
       users[username]=password
-      with open("login.json","w")as file:
+      with open(Path(__file__).with_name("login.json"),"w")as file:
          json.dump(users,file,indent=4)
       print("registration successful!")
 
@@ -29,3 +30,23 @@ def login():
       print("login successfully!")
    else:
       print("invalid username or password")
+
+while True:
+    print("\n----- LOGIN SYSTEM -----")
+    print("1. Register")
+    print("2. Login")
+    print("3. Exit")
+
+    choice =input("enter your choice")
+    match choice:
+       case "1":
+          registration()
+          break
+       case "2":
+          login()
+          break
+       case "3":
+          exit
+       case _:
+          print("invalid choice")
+          
