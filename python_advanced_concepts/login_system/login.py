@@ -19,3 +19,13 @@ def registration():
          json.dump(users,file,indent=4)
       print("registration successful!")
 
+def login():
+   users=load_users()
+
+   username=input("Enter your username")
+   password=input("Enter your password")
+
+   if username in users and users[username]==password:
+      print("login successfully!")
+   else:
+      print("invalid username or password")
