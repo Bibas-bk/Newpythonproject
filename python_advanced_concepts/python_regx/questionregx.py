@@ -16,3 +16,7 @@ print(ram.group())
 input1="Hello PYTHON world"
 g=re.findall(r"[A-Z]",input1)
 print(g)
+#count the number of space
+input2=input("enter a some sentence")
+d=re.findall(r'\s',input2)
+print(len(d))
