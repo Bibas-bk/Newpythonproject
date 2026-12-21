@@ -23,3 +23,12 @@ try:
         f.close()
 except:
     print("file doesnot exist so it cannot open")
+
+#raise the exception
+while True:
+  num=int(input("enter some num"))
+  if num<0:
+    raise Exception("your num is a negative please enter a valid num")
+  else:
+      print("you sucessfully enter correct num ")
+      break
