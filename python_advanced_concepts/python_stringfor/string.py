@@ -21,3 +21,23 @@ def conversion(feet):
 feet1=int(input("enter a feet of plane flying"))
 txt=f"The plane is flying at a {conversion(feet1)} meter altitude"
 print(txt)
+#left align the value
+print(f"ram is good boy {1:<8} and smart")
+#center align
+print(f"ram is good boy {1:^8} and smart")
+#adding + and - at left most position
+print(f"ram is good boy {-1:=8} and smart")
+print(f"ram is good boy {5:b} and smart")
+#use of format
+quantity = 3
+itemno = 567
+price = 49
+myorder = "I want {} pieces of item number {} for {:.2f} dollars."
+print(myorder.format(quantity, itemno, price))
+#using a index
+quantity = 3
+itemno = 567
+price = 49
+myorder = "I want {0} pieces of item number {1} for {2:.2f} dollars."
+print(myorder.format(quantity, itemno, price))
+
