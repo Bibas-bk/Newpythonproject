@@ -10,3 +10,11 @@ except ZeroDivisionError:
     print("cannot divide by zero")
 else:
     print(result)
+
+#list index access
+fruits=["apple","banana","cherry","mango"]
+ind=int(input("enter a index"))
+try:
+   print(fruits[ind])
+except IndexError:
+   print("invalid index")
