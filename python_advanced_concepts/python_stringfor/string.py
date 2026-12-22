@@ -14,3 +14,10 @@ print("customer says: can you give me some discount")
 discount=int(input("enter a discount"))
 print(f"shopkeeper says: i can give{discount}% discount")
 print(f"so final price is {price-(price*discount/100)}")
+
+#converting feet into meters
+def conversion(feet):
+    return feet*0.3048
+feet1=int(input("enter a feet of plane flying"))
+txt=f"The plane is flying at a {conversion(feet1)} meter altitude"
+print(txt)
