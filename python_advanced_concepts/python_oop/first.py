@@ -18,4 +18,21 @@ print(c2.display())
 print(c3.display())
 
 class car:#creating pass with out any content
-    pass
+    def __init__(self,model,mYear,Name="BMW"):
+        self.Name=Name
+        self.model=model
+        self.mYear=mYear
+    def start(self):
+        print("engine starts")
+    def stop(self):
+        print("engine stops")
+    def details(self):
+        print("Model:",self.model)
+        print("Manufacture Year:",self.mYear)
+
+c1=car("M4",2009)
+print(c1.start())
+print(c1.details())
+print(c1.stop())
+
+
