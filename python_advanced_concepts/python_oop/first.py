@@ -27,8 +27,10 @@ class car:#creating pass with out any content
     def stop(self):
         print("engine stops")
     def details(self):
+        print("Name:",self.Name)
         print("Model:",self.model)
         print("Manufacture Year:",self.mYear)
+
 
 c1=car("M4",2009)
 print(c1.start())
