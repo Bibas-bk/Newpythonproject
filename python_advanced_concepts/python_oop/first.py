@@ -36,5 +36,15 @@ c1=car("M4",2009)
 print(c1.start())
 print(c1.details())
 print(c1.stop())
+#we can call another method within the class using self
+class Person:
+    def __init__(self,name):
+        self.name=name
+    def greet(self):
+        return "Hello" + self.name
+    def welcome(self):
+        message=self.greet()
+        print(message + "welcome to our page")
 
-
+p1=Person("Ram")
+p1.welcome()        
