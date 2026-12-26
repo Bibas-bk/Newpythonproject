@@ -32,3 +32,12 @@ class Person:
 
 p1=Person("Bibas",18)
 p1.celebrate_birthday()
+
+#__str__method:it controls what is returned when object is printed
+class Animal:
+    def __init__(self,name):
+        self.name=name
+    def __str__(self):
+        return f"{self.name}"
+a1=Animal("Lion")
+print(a1)
