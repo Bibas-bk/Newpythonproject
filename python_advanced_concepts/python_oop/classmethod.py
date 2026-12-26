@@ -41,3 +41,21 @@ class Animal:
         return f"{self.name}"
 a1=Animal("Lion")
 print(a1)
+
+#mutliple method work together in class
+class Playlist:
+    def __init__(self,name):
+        self.name=name
+        self.songs=[]
+
+    def add_song(self,song):
+        self.songs.append(song)
+        print(f"added:{song}")
+    def remove_song(self,song):
+        if song in self.songs:
+            self.songs.remove(song)
+            print(f"Removed {song} from playlist")
+    def display_all(self):
+        for song in self.songs:
+            print(f"-{song}")
+
