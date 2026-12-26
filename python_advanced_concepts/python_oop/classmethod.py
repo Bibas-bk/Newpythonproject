@@ -59,3 +59,8 @@ class Playlist:
         for song in self.songs:
             print(f"-{song}")
 
+myplay=Playlist("favorite")
+myplay.add_song("love me like you do")
+myplay.add_song("bala")
+myplay.remove_song("bala")
+myplay.display_all()
