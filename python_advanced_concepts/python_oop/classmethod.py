@@ -30,3 +30,5 @@ class Person:
         self.age+=1
         print(f"Happy birthday! Now your are {self.age} years old")
 
+p1=Person("Bibas",18)
+p1.celebrate_birthday()
