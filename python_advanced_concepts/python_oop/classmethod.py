@@ -20,3 +20,13 @@ print(c1.add(2,3))
 print(c1.sub(3,4))
 print(c1.mul(2,3))
 print(c1.div(2,0))
+
+print("modifying the properties of an object")
+class Person:
+    def __init__(self,name,age):
+        self.name=name
+        self.age=age
+    def celebrate_birthday(self):
+        self.age+=1
+        print(f"Happy birthday! Now your are {self.age} years old")
+
